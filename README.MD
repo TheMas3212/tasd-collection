@@ -80,6 +80,10 @@
   - Authors: Brandon
   - https://tasvideos.org/6313M
 
+- 3289M.tasd
+  - NES The Legend of Zelda "Swordless Challenge" in 24:39.71
+  - Authors: Lord Tom
+  - https://tasvideos.org/3289M
 
 # SNES
 
